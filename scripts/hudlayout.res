@@ -814,9 +814,24 @@
  
 	//end fighter pilot crosshair (4x3)
  
-
-	
-	
+	//--------------------------------------------------------------
+	// TRANSPARENT VIEWMODELS
+	//--------------------------------------------------------------
+	"TransparentViewmodel"
+	{
+		"ControlName"		"ImagePanel"
+		"fieldName"			"TransparentViewmodel"
+		"xpos"				"0"
+		"ypos"				"0"
+		"zpos"				"-100"
+		"wide"				"f0"
+		"tall"				"480"
+		"visible"			"0"		// Change to "1" to enable
+		"enabled"			"0"		// Change to "1" to enable
+		"image"				"replay/thumbnails/transparent"
+		"scaleImage"		"1"
+	}
+	//--------------------------------------------------------------
 	HudPlayerStatus
 	{
 		"fieldName" "HudPlayerStatus"
