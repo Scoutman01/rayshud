@@ -76,13 +76,12 @@ Scheme
 				"yres"	"1024 1199"
 				"antialias"	"1"
 			}
-			"5"
+			"5" // Misyl: Proportional
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"22"
+				"tall"		"9"
 				"weight"	"0"
 				"range"		"0x0000 0x017F"
-				"yres"	"1200 6000"
 				"antialias"	"1"
 			}
 			"6"
@@ -109,6 +108,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 				"yres"	"600 767"
 			}
@@ -116,6 +116,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 				"yres"	"768 1023"
 				"antialias"	"1"
@@ -124,16 +125,17 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"14"
+				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 				"yres"	"1024 1199"
 				"antialias"	"1"
 			}
-			"5"
+			"5" // Misyl: Proportional
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"16"
+				"tall"		"9"
+				"weight"	"0"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
-				"yres"	"1200 6000"
 				"antialias"	"1"
 			}
 		}
@@ -173,13 +175,12 @@ Scheme
 				"yres"		"1024 1199"
 				"antialias"	"1"
 			}
-			"5"
+			"5" // Misyl: Proportional
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"30"
+				"tall"		"18"
 				"weight"	"900"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
-				"yres"	"1200 6000"
 				"antialias"	"1"
 			}
 			"6"
@@ -203,9 +204,10 @@ Scheme
 			"1"
 			{
 				"name"		 "Cerbetica_edited"
-				"tall" 		 "18"
-				"additive"	 "0"
-				"antialias"	 "1"
+				"tall"		"18"
+				"weight"	"900"
+				"antialias" "1"
+				"additive"	"1"
 			}
 		}
 
@@ -225,9 +227,37 @@ Scheme
 			"1"
 			{
 				"name"		 "Cerbetica_edited"
-				"tall" 		 "12"
-				"additive"	 "0"
-				"antialias"	 "1"
+				"tall"		"12"
+				"weight"	"700"
+				"yres"	"480 599"
+			}
+			"2"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"13"
+				"weight"	"700"
+				"yres"	"600 767"
+			}
+			"3"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"14"
+				"weight"	"700"
+				"yres"	"768 1023"
+			}
+			"4"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"20"
+				"weight"	"700"
+				"yres"	"1024 1199"
+			}
+			"5" // Misyl: Proportional
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"12"
+				"weight"	"700"
+				"antialias"	"1"
 			}
 		}
 		"HudFontGiant"
@@ -235,37 +265,46 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"32"
+				"tall"		"24"
 				"tall_lodef"	"80"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
+				"yres"		"480 599"
 			}
 			"2"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"44"
+				"tall"		"32"
 				"tall_hidef"	"120"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
+				"yres"		"600 767"
 			}
 			"3"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"48"
+				"tall"		"44"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
+				"yres"		"768 1023"
 			}
 			"4"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"52"
+				"tall"		"48"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
+				"yres"		"1024 1199"
 			}
 			"5"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"72"
+				"tall"		"24"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -275,7 +314,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"64"
+				"tall"		"44"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -286,7 +326,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"48"
+				"tall"		"35"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -297,7 +338,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"44"
+				"tall"		"36"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -307,7 +349,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"36"
+				"tall"		"30"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -317,7 +360,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"36"
+				"tall"		"30"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -327,7 +371,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"32"
+				"tall"		"24"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -337,7 +382,17 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"32"
+				"tall"		"24"
+				"weight"	"500"
+				"yres"		"1 1199"
+				"additive"	"0"
+				"antialias" "1"
+			}
+			"2" // Misyl: Proportional
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"10"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -347,7 +402,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"28"
+				"tall"		"24"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -357,7 +413,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"24"
+				"tall"		"18"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -367,7 +424,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"22"
+				"tall"		"18"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -377,7 +435,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"22"
+				"tall"		"18"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -388,6 +447,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"14"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -398,6 +458,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"16"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -408,6 +469,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"14"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -418,8 +480,10 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"14"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
+				"dropshadow"	"1"
 			}
 		}
 		"HudFontSmallest"
@@ -428,20 +492,21 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
 		}
-		
-
 		"HudFontSmallestShadow"
 		{
 			"1"
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
+				"dropshadow"	"1"
 			}
 		}
 		"HudFontSmallestBold"
@@ -450,6 +515,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -459,7 +525,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"12"
+				"tall"		"6"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -470,6 +537,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"10"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -480,6 +548,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"16"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -490,6 +559,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"0"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -500,6 +570,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"10"
+				"weight"	"0"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -510,6 +581,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"8"
+				"weight"	"0"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -520,6 +592,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
+				"weight"	"400"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -530,6 +603,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"11"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -540,9 +614,9 @@ Scheme
 			{
 				"bitmap"	"1"
 				"name"		"Buttons"
-				"scalex"	"1.0"
+				"scalex"	"0.5"
 				"scalex_lodef"		"0.75"
-				"scaley"	"1.0"
+				"scaley"	"0.5"
 				"scaley_lodef"		"0.75"
 			}
 		}
@@ -566,12 +640,45 @@ Scheme
 				"scaley"	"0.4"
 			}
 		}
+		GameUIButtonsSteamController
+		{
+			"1"
+			{
+				"bitmap"	"1"
+				"name"		"ButtonsSC"
+				"scalex"	"0.5"
+				"scalex_lodef"		"0.75"
+				"scaley"	"0.5"
+				"scaley_lodef"		"0.75"
+			}
+		}
+		GameUIButtonsSteamControllerSmall
+		{
+			"1"
+			{
+				"bitmap"	"1"
+				"name"		"ButtonsSC"
+				"scalex"	"0.25"
+				"scaley"	"0.25"
+			}
+		}
+		GameUIButtonsSteamControllerSmallest
+		{
+			"1"
+			{
+				"bitmap"	"1"
+				"name"		"ButtonsSC"
+				"scalex"	"0.15"
+				"scaley"	"0.15"
+			}
+		}
 		"GameUIButtonText"
 		{
 			"1"
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"18"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -758,12 +865,13 @@ Scheme
 				"antialias" "1"
 			}
 		}
-		"CloseCaption_Normal"
+		"CloseCaption"
 		{
 			"1"
 			{
 				"name"		"Cerbetica Bold"
-				"tall"		"32"
+				"tall"		"14"
+				"weight"	"500"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 			}
 		}
@@ -772,7 +880,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica Bold"
-				"tall"		"32"
+				"tall"		"14"
+				"weight"	"500"
 				"italic"	"1"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 			}
@@ -782,7 +891,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica Bold"
-				"tall"		"32"
+				"tall"		"14"
+				"weight"	"900"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 			}
 		}
@@ -791,7 +901,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica Bold"
-				"tall"		"32"
+				"tall"		"14"
+				"weight"	"900"
 				"italic"	"1"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 			}
@@ -801,10 +912,12 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica Bold"
-				"tall"		"32"
+				"tall"		"10"
+				"weight"	"900"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
 			}
 		}
+
 		// this is the symbol font
 		"Marlett"
 		{
@@ -817,7 +930,6 @@ Scheme
 				"range"		"0x0000 0x007F"	//	Basic Latin
 			}
 		}
-		
 		"MarlettSmall"
 		{
 			"1"
@@ -881,8 +993,11 @@ Scheme
 			{
 				"name"			"Cerbetica_edited"
 				"tall"			"28"
-				"additive"	"0"
-				"antialias" "1"
+				"antialias"		"1" 
+				"custom"		"1" [$OSX]
+				"weight"		"500"
+				"weight_lodef"	"800"
+				"weight_hidef"	"1000"
 			}
 		}
 		"ChalkboardTitleBig"
@@ -891,8 +1006,11 @@ Scheme
 			{
 				"name"			"Cerbetica_edited"
 				"tall"			"40"
-				"additive"	"0"
-				"antialias" "1"
+				"antialias"		"1"
+				"custom"		"1" [$OSX]
+				"weight"		"500"
+				"weight_lodef"	"800"
+				"weight_hidef"	"1000"
 			}
 		}
 		"ChalkboardTitleMedium"
@@ -901,8 +1019,9 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"24"
-				"additive"	"0"
 				"antialias" "1"
+				"custom"		"1" [$OSX]
+				"weight"	"500"
 			}
 		}
 		"ChalkboardText"
@@ -910,10 +1029,24 @@ Scheme
 			"1"
 			{
 				"name"			"Cerbetica_edited"
-				"tall"			"14"
-				"additive"		"0"
-				"antialias" 	"1"
-
+				"tall"			"14" [!$OSX]
+				"tall"			"15" [$OSX]
+				"tall_lodef"	"32"
+				"tall_hidef"	"32"
+				"antialias"		"1"
+				"custom"		"1" [$OSX]
+				"weight"		"500"
+			}
+		}
+		"ScoreboardSmallest"
+		{
+			"1"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"6"
+				"weight"	"400"
+				"additive"	"0"
+				"antialias" "1"
 			}
 		}
 		"ScoreboardVerySmall"
@@ -1077,7 +1210,6 @@ Scheme
 				"antialias" "1"
 			}
 		}
-
 		"MatchSummaryTeamScores"
 		{
 			"1"
@@ -1101,7 +1233,6 @@ Scheme
 				"antialias" "1"
 			}
 		}
-
 		"MatchSummaryWinner"
 		{
 			"1"
@@ -1112,8 +1243,7 @@ Scheme
 				"additive"	"0"
 				"antialias" "1"
 			}
-		}		
-		
+		}
 		"CompMatchStartTeamNames"
 		{
 			"1"
@@ -1124,8 +1254,7 @@ Scheme
 				"additive"	"0"
 				"antialias" "1"
 			}
-		}		
-		
+		}
 		"ControlPointTimer"
 		{
 			"1"
@@ -1154,7 +1283,8 @@ Scheme
 			"1"
 			{
 				"name"		"Cerbetica_edited"
-				"tall"		"12"
+				"tall"		"10"
+				"weight"	"400"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -1387,8 +1517,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"36"
-				"additive"	"0"
-				"antialias" "1"
+				"weight"	"500"
 			}
 		}
 		MatchmakingDialogSessionOptionsTitle
@@ -1397,8 +1526,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"30"
-				"additive"	"0"
-				"antialias" "1"
+				"weight"	"500"
 			}
 		}
 		MatchmakingDialogMenuLarge
@@ -1407,8 +1535,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"28"
-				"additive"	"0"
-				"antialias" "1"
+				"weight"	"500"
 			}
 		}
 		MatchmakingDialogMenuBrowserHostname
@@ -1435,8 +1562,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"22"
-				"additive"	"0"
-				"antialias" "1"
+				"weight"	"500"
 			}
 		}
 		MatchmakingDialogMenuMediumSmall
@@ -1445,8 +1571,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"18"
-				"additive"	"0"
-				"antialias" "1"
+				"weight"	"500"
 			}
 		}
 		MatchmakingDialogMenuSmall
@@ -1485,6 +1610,7 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"36"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -1521,6 +1647,17 @@ Scheme
 				"antialias" "1"
 			}
 		}
+		"ImportToolSmallestBold"
+		{
+			"1"
+			{
+				"name"		"Cerbetica Bold"
+				"tall"		"10"
+				"weight"	"600"
+				"additive"	"0"
+				"antialias" 	"1"
+			}
+		}
 		"ImportToolSmallest"
 		{
 			"1"
@@ -1540,7 +1677,6 @@ Scheme
 				"tall"		"10"
 				"weight"	"400"
 				"additive"	"0"
-				"dropshadow""1"
 				"antialias" "1"
 			}
 		}
@@ -1580,11 +1716,11 @@ Scheme
 		{
 		"1"
 			{
-				
-				"name"		 "Cerbetica_edited"
-				"tall" 		 "12"
-				"additive"	 "0"
-				"antialias"	 "1"
+				"name"		"Cerbetica_edited"
+				"tall"		"12"
+				"weight"	"500"
+				"additive"	"0"
+				"antialias" "1"
 			}
 		}
 		"ItemFontNameSmall"
@@ -1593,6 +1729,7 @@ Scheme
 			{
 				"name"		 "Cerbetica_edited"
 				"tall" 		 "13"
+				"weight"	"500"
 				"additive"	 "0"
 				"antialias"	 "1"
 			}
@@ -1603,6 +1740,7 @@ Scheme
 			{
 				"name"		 "Cerbetica_edited"
 				"tall" 		 "14"
+				"weight"	"500"
 				"additive"	 "0"
 				"antialias"	 "1"
 			}
@@ -1624,6 +1762,7 @@ Scheme
 			{
 				"name"		 "Cerbetica_edited"
 				"tall" 		 "10"
+				"weight"	"500"
 				"additive"	 "0"
 				"antialias"	 "1"
 			}
@@ -1644,6 +1783,7 @@ Scheme
 			{
 				"name"		 "Cerbetica_edited"
 				"tall" 		 "11"
+				"weight"	"500"
 				"additive"	 "0"
 				"antialias"	 "1"
 			}
@@ -1654,6 +1794,7 @@ Scheme
 			{
 				"name"		 "Cerbetica_edited"
 				"tall" 		 "12"
+				"weight"	"500"
 				"additive"	 "0"
 				"antialias"	 "1"
 			}	
@@ -1670,12 +1811,14 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+
 		"AchievementTracker_Name"
 		{
 			"1"
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"9"
+				"weight"	"500"
 				"additive"	"0"
 				"antialias" "1"
 			}
@@ -1686,6 +1829,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"9"
+				"weight"	"500"
+				"blur"		"3"
 				"additive"	"1"
 				"antialias" 	"1"
 			}
@@ -1696,6 +1841,7 @@ Scheme
 			{
 				"name"		"Verdana"
 				"tall"		"7"
+				"weight"	"0"
 				"additive"	"1"
 				"antialias" 	"1"
 			}
@@ -1705,7 +1851,8 @@ Scheme
 			"1"
 			{
 				"name"		"Verdana"
-				"tall"		"7"
+				"tall"		"7" [!$POSIX]
+				"tall"		"8" [$POSIX]
 				"weight"	"0"
 				"additive"	"1"
 				"antialias" 	"1"
@@ -1716,7 +1863,8 @@ Scheme
 			"1"
 			{
 				"name"		"Verdana"
-				"tall"		"7"
+				"tall"		"7" [!$POSIX]
+				"tall"		"8" [$POSIX]
 				"weight"	"0"
 				"antialias" 	"1"
 			}
@@ -1726,12 +1874,12 @@ Scheme
 			"1"
 			{
 				"name"		"Verdana"
-				"tall"		"7"
+				"tall"		"7" [!$POSIX]
+				"tall"		"8" [$POSIX]
 				"weight"	"0"
 				"blur"		"3"
 				"additive"	"1"
 				"antialias" 	"1"
-				"custom"	"1"
 			}
 		}
 		"ItemTrackerScore_InGame"
@@ -1744,10 +1892,12 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
+
 		"QuestFlavorText"
 		{
 			"1"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"10"
 				"weight"	"400"
@@ -1757,6 +1907,7 @@ Scheme
 			}
 			"2"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"14"
 				"weight"	"400"
@@ -1766,6 +1917,7 @@ Scheme
 			}
 			"3"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"18"
 				"weight"	"400"
@@ -1779,6 +1931,7 @@ Scheme
 		{
 			"1"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"10"
 				"weight"	"800"
@@ -1788,6 +1941,7 @@ Scheme
 			}
 			"2"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"14"
 				"weight"	"800"
@@ -1797,6 +1951,7 @@ Scheme
 			}
 			"3"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"18"
 				"weight"	"800"
@@ -1810,6 +1965,7 @@ Scheme
 		{
 			"1"
 			{
+				//"name"		"OCR A Extended" [$WINDOWS]
 				"name"		"ocra"
 				"tall"		"16"
 				"weight"	"400"
@@ -2008,6 +2164,7 @@ Scheme
 				"italic"	"1"
 			}
 		}
+
 		//
 		//////////////////// REPLAY FONTS //////////////////////////////
 		//
@@ -2063,7 +2220,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"12"
-				"additive"	"1"
+				"weight"	"500"
+				"additive"	"0"
 				"antialias" 	"1"
 			}
 		}
@@ -2126,7 +2284,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"11"
-				"additive"	"1"
+				"weight"	"500"
+				"additive"	"0"
 				"antialias" "1"
 			}
 		}
@@ -2136,7 +2295,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"14"
-				"additive"	"1"
+				"weight"	"500"
+				"additive"	"0"
 				"antialias" "1"
 			}
 		}
@@ -2146,7 +2306,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"18"
-				"additive"	"1"
+				"weight"	"500"
+				"additive"	"0"
 				"antialias" "1"
 			}
 		}
@@ -2156,7 +2317,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"24"
-				"additive"	"1"
+				"weight"	"500"
+				"additive"	"0"
 				"antialias" "1"
 			}
 		}
@@ -2166,7 +2328,8 @@ Scheme
 			{
 				"name"		"Cerbetica_edited"
 				"tall"		"18"
-				"additive"	"1"
+				"weight"	"500"
+				"additive"	"0"
 				"antialias" "1"
 			}
 		}
@@ -2196,6 +2359,7 @@ Scheme
 				"antialias" "1"
 			}
 		}
+
 		ControllerHintText
 		{
 			"1"
@@ -2218,6 +2382,109 @@ Scheme
 				"weight"	"400"
 				"additive"	"0"
 				"antialias" 	"1"
+			}
+		}
+
+		"XPSource"
+		{
+			"1"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"11"
+				"weight"	"500"
+				"antialias" 	"1"
+			}
+		}
+
+		"XPSource_Glow"
+		{
+			"1"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"11"
+				"weight"	"500"
+				"blur"		"3"
+				"additive"	"1"
+				"antialias" 	"1"
+			}
+		}
+
+		"MapVotesPercentage"
+		{
+			"1"
+			{
+				"name"		"Cerbetica_edited"
+				"tall"		"12"
+				"weight"	"500"
+				"additive"	"0"
+				"antialias" "1"
+				"dropshadow"	"1"
+			}
+		}
+
+		"QuestMap_Small_Blur"
+		{
+			"1"
+			{
+				//"name"		"OCR A Extended" [$WINDOWS]
+				"name"		"ocra"
+				"tall"		"7"
+				"weight"	"0"
+				"blur"		"3"
+				"additive"	"1"
+				"antialias" 	"1"
+			}
+		}
+
+		"QuestMap_Small"
+		{
+			"1"
+			{
+				//"name"		"OCR A Extended" [$WINDOWS]
+				"name"		"ocra"		
+				"tall"		"7"
+				"weight"	"400"
+				"additive"	"0"
+				"antialias" "1"
+			}
+		}
+
+		"QuestMap_Medium"
+		{
+			"1"
+			{
+				//"name"		"OCR A Extended" [$WINDOWS]
+				"name"		"ocra"
+				"tall"		"10"
+				"weight"	"400"
+				"additive"	"0"
+				"antialias" "1"
+			}
+		}
+
+		"QuestMap_Large"
+		{
+			"1"
+			{
+				//"name"		"OCR A Extended" [$WINDOWS]
+				"name"		"ocra"
+				"tall"		"14"
+				"weight"	"400"
+				"additive"	"0"
+				"antialias" "1"
+			}
+		}
+
+		"QuestMap_Huge"
+		{
+			"1"
+			{
+				//"name"		"OCR A Extended" [$WINDOWS]
+				"name"		"ocra"
+				"tall"		"30"
+				"weight"	"400"
+				"additive"	"0"
+				"antialias" "1"
 			}
 		}
 
@@ -2359,6 +2626,16 @@ Scheme
 			{
 				"name"		 "Cerbetica_edited"
 				"tall" 		 "12"
+				"additive"	 "0"
+				"antialias"	 "1"
+			}
+		}
+		"Cerbetica13"
+		{
+			"1"
+			{
+				"name"		 "Cerbetica_edited"
+				"tall" 		 "13"
 				"additive"	 "0"
 				"antialias"	 "1"
 			}
@@ -2819,67 +3096,6 @@ Scheme
 				"antialias" 	"1"
 			}
 		}
-		
-		"QuestMap_Small_Blur"
-		{
-			"1"
-			{
-				"name"			"ocra"
-				"tall"			"7"
-				"weight"		"0"
-				"blur"			"3"
-				"additive"		"1"
-				"antialias" 	"1"
-			}
-		}
-
-		"QuestMap_Small"
-		{
-			"1"
-			{
-				"name"			"ocra"
-				"tall"			"7"
-				"weight"		"400"
-				"additive"		"0"
-				"antialias" 	"1"
-			}
-		}
-
-		"QuestMap_Medium"
-		{
-			"1"
-			{
-				"name"			"ocra"
-				"tall"			"10"
-				"weight"		"400"
-				"additive"		"0"
-				"antialias" 	"1"
-			}
-		}
-
-		"QuestMap_Large"
-		{
-			"1"
-			{
-				"name"			"ocra"
-				"tall"			"14"
-				"weight"		"400"
-				"additive"		"0"
-				"antialias" 	"1"
-			}
-		}
-
-		"QuestMap_Huge"
-		{
-			"1"
-			{
-				"name"			"ocra"
-				"tall"			"30"
-				"weight"		"400"
-				"additive"		"0"
-				"antialias" 	"1"
-			}
-		}
 	}
 	
 	//////////////////////// BITMAP FONT FILES /////////////////////////////
@@ -2887,6 +3103,7 @@ Scheme
 	{
 		// UI buttons, custom font, (256x64)
 		"Buttons"		"materials/vgui/fonts/buttons_32.vbf"
+		"ButtonsSC"		"materials/vgui/fonts/buttons_sc.vbf"
 	}
 
 	CustomFontFiles
@@ -2949,36 +3166,101 @@ Scheme
 				"range" "0x0000 0xFFFF"
 			}
 		}
-		"7" // Main font
+		"7"
 		{
-		
+			"font"	"resource/ocra.ttf"
+			"name" "ocra"
+			"turkish"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"swedish"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"spanish"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"romanian"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"polish"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"norwegian"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"danish"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"hungarian"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"german"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"french"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"finnish"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"czech"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"bulgarian"
+			{
+				"range" "0x0000 0x007E"
+			}
+			"russian"
+			{
+				"range" "0x0000 0x007E"
+			}
+		}
+		"10"		"resource/linux_fonts/DejaVuSans.ttf"
+		"11"		"resource/linux_fonts/DejaVuSans-Bold.ttf"
+		"12"		"resource/linux_fonts/DejaVuSans-BoldOblique.ttf"
+		"13"		"resource/linux_fonts/DejaVuSans-Oblique.ttf"
+		"14"		"resource/linux_fonts/LiberationSans-Regular.ttf"
+		"15"		"resource/linux_fonts/LiberationSans-Bold.ttf"
+		"16"		"resource/linux_fonts/LiberationMono-Regular.ttf"
+		"17"		"resource/linux_fonts/FiraSans-Regular.ttf"
+		"Cerbetica" // Main font
+		{
 			"font" "resource/fonts/Cerbetica.ttf"
 			"name" "Cerbetica"
 		}
-		"8" // Tournament HUD block
+		"Blocks" // Tournament HUD block
 		{
-		
 			"font" "resource/fonts/Blocks.ttf"
 			"name" "Blocks"
 		}
-		"10" // Thin Cross
+		"Symbol" // Thin Cross
 		{
 			"font" "resource/fonts/Symbol.ttf"
 			"name" "Symbol"
 		}
-		"12" // Edited font for TargetIDs, menus, etc.
+		"Cerbetica_edited" // Edited font for TargetIDs, menus, etc.
 		{
-		
 			"font" "resource/fonts/Cerbetica_edited.ttf"
 			"name" "Cerbetica_edited"
 		}
-		"13" // Cerbetica bolded, for ammo/health, etc.
+		"Cerbetica Bold" // Cerbetica bolded, for ammo/health, etc.
 		{
-		
 			"font" "resource/fonts/Cerbetica_bold.ttf"
 			"name" "Cerbetica Bold"
 		}
-		"14" // Used for main menu icons
+		"Heydings Icons" // Used for main menu icons
 		{
 			"font" "resource/fonts/heydings_icons.ttf"
 			"name" "Heydings Icons"
