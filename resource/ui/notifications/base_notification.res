@@ -28,7 +28,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		"scaleImage"	"1"	
-		"icon"			""
+		"icon"			"ico_notify_sixty_seconds"
 	}
 	
 	"Notification_Label"
@@ -44,7 +44,7 @@
 		"pinCorner"		"0"
 		"visible"		"1"
 		"enabled"		"1"
-		"labelText"		""
+		"labelText"		"60 seconds until gates open"
 		"textAlignment"	"West"
 		"dulltext"		"0"
 		"brighttext"	"0"
