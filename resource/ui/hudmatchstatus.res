@@ -478,7 +478,7 @@
 			{
 				"ControlName"	"CExLabel"
 				"fieldName"		"respawntime"
-				"font"			"Cerbetica13"
+				"font"			"Cerbetica9"
 				"xpos"			"cs-0.5"
 				"ypos"			"0"
 				"zpos"			"5"
