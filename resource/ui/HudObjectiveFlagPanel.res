@@ -257,26 +257,21 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"CarriedImage"
-		"xpos"			"9999"
-		"ypos"			"9999"	[$WIN32]
+		"xpos"			"cs-0.5"
+		"ypos"			"r77"
 		"zpos"			"10"
-		"wide"			"100"
-		"tall"			"100"
+		"wide"			"32"
+		"tall"			"32"
 		"visible"		"0"
 		"enabled"		"1"
 		"image"			"../hud/objectives_flagpanel_carried_red"
 		"scaleImage"	"1"
-		
-		"if_hybrid"
-		{
-			"ypos"		"r142"
-		}
-		
+
 		"if_specialdelivery"
 		{
-			"visible"	"r142"
+			"ypos"		"r60"
 		}
-	}		
+	}
 	
 	"PlayingTo"
 	{
@@ -342,7 +337,7 @@
 		}
 	}	
 		
-		"BlueFlag"
+	"BlueFlag"
 	{
 		"ControlName"	"CTFFlagStatus"
 		"fieldName"		"BlueFlag"
@@ -427,7 +422,7 @@
 		"ControlName"	"CTFArrowPanel"
 		"fieldName"		"CaptureFlag"
 		"xpos"			"c-28"
-		"ypos"			"r100"	[$WIN32]
+		"ypos"			"r95"	[$WIN32]
 		"zpos"			"5"
 		"wide"			"56"
 		"tall"			"56"
@@ -441,7 +436,7 @@
 		
 		"if_specialdelivery"
 		{
-			"ypos"		"r100"
+			"ypos"		"r75"
 		}
 	}
 	
@@ -449,10 +444,10 @@
 	{
 		"ControlName"	"ImagePanel"
 		"fieldName"		"PoisonIcon"
-		"xpos"			"cs-0.5"
-		"ypos"			"r75"
+		"xpos"			"cs-2.5"
+		"ypos"			"r78"
 		"zpos"			"6"
-		"wide"			"40"
+		"wide"			"20"
 		"tall"			"o1"
 		"visible"		"0"
 		"enabled"		"1"
@@ -464,8 +459,8 @@
 	{
 		"ControlName"	"CExLabel"
 		"fieldName"		"PoisonTimeLabel"
-		"xpos"			"cs-0.5"
-		"ypos"			"r65"
+		"xpos"			"cs-1.5"
+		"ypos"			"r78"
 		"zpos"			"6"
 		"wide"			"40"
 		"tall"			"20"
@@ -473,7 +468,7 @@
 		"enabled"		"1"
 		"textAlignment"	"center"	
 		"labelText"		"%redscore%"
-		"font"			"HudFontMediumBold"
+		"font"			"Cerbetica14"
 		"fgcolor"		"TanLight"
 	}	
 	
