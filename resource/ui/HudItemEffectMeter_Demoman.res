@@ -101,7 +101,8 @@
 		"font"					"CerbeticaBold28"
 		"font_minmode"			"CerbeticaBold16"
 	}
-		"ItemEffectMeterCountBackground"
+	
+	"ItemEffectMeterCountBackground"
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ItemEffectMeterCountBackground"

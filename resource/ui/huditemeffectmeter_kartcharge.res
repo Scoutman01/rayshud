@@ -46,7 +46,7 @@
 		"autoResize"			"1"
 		"pinCorner"				"2"
 		"visible"				"1"
-		"enabled"				"1"
+		"enabled"				"0"
 		"visible_minmode"		"0"
 		"enabled_minmode"		"0"
 		"tabPosition"			"0"

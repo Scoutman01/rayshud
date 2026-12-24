@@ -85,8 +85,8 @@
 		"fieldName"				"ItemEffectMeterCount"
 		"xpos"					"190"
 		"ypos"					"10"
-		"xpos"					"192"
-		"ypos"					"5"
+		"xpos_minmode"			"192"
+		"ypos_minmode"			"5"
 		"zpos"					"2"
 		"wide"					"40"
 		"tall"					"20"	
@@ -101,7 +101,8 @@
 		"font"					"CerbeticaBold28"
 		"font_minmode"			"CerbeticaBold16"
 	}
-		"ItemEffectMeterCountBackground"
+	
+	"ItemEffectMeterCountBackground"
 	{
 		"ControlName"			"CExLabel"
 		"fieldName"				"ItemEffectMeterCountBackground"
