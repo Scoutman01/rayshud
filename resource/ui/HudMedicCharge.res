@@ -178,6 +178,7 @@
 		"ypos_minmode"		"23"
 		"zpos_minmode"		"4"
 		"wide_minmode"		"20"
+		"tall_minmode" 		"10"
 		"tall" 				"9"
 		"autoResize" 		"0"
 		"pinCorner" 		"0"
