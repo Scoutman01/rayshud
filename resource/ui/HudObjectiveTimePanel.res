@@ -70,9 +70,9 @@
 		if_match
 		{
 			"proportionaltoparent"	"1"
-			"wide"					"36"
-			"xpos"					"2"
-			"ypos"					"18"
+			"xpos"					"0"
+			"ypos"					"23"
+			"wide"					"p1"
 			"font"					"HudFontSmallestBold"
 		}
 	}			
@@ -119,12 +119,10 @@
 		if_match
 		{
 			"proportionaltoparent"	"1"
+			"xpos"					"0"
+			"ypos"					"23"
+			"wide"					"p1"
 			"font"					"HudFontSmallestBold"
-			"xpos"					"c0"
-			"wide"					"72"
-			"ypos"					"22"
-			"font"			"Cerbetica10"
-
 		}
 	}			
 	"OvertimeBG"
@@ -172,9 +170,10 @@
 		if_match
 		{
 			"proportionaltoparent"	"1"
-			"xpos"					"cs-0.5"
-			"ypos"					"22"
-			"font"			"Cerbetica10"
+			"xpos"					"0"
+			"ypos"					"23"
+			"wide"					"p1"
+			"font"					"HudFontSmallestBold"
 		}		
 	}			
 	"SuddenDeathBG"
@@ -220,9 +219,10 @@
 		if_match
 		{
 			"proportionaltoparent"	"1"
-			"xpos"					"cs-0.5"
-			"ypos"					"22"
-			"font"			"Cerbetica10"
+			"xpos"					"0"
+			"ypos"					"23"
+			"wide"					"p1"
+			"font"					"HudFontSmallestBold"
 		}		
 	}	
 	"SetupBG"
@@ -272,12 +272,10 @@
 		if_match
 		{
 			"proportionaltoparent"	"1"
-			"xpos"					"cs-0.5"
-			"ypos"					"17"
-			"ypos_minmode"			"17"
+			"xpos"					"0"
+			"ypos"					"23"
+			"wide"					"p1"
 			"font"					"HudFontSmallestBold"
-			"font_hidef"			"HudFontSmallestBold"
-			"font_lodef"			"HudFontSmallestBold"
 		}		
 	}	
 	"ServerTimeLimitLabelBG"
