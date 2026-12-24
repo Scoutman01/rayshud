@@ -281,7 +281,6 @@
 				"proportionaltoparent"	"1"
 				"xpos"			"cs-0.5"
 				"ypos"			"13"
-				"ypos_minmode"	"9"
 				"wide"			"45"
 				"tall"			"10"
 				"font"			"HudFontSmall"
