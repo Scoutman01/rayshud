@@ -131,58 +131,6 @@
 			"spotlight" "1"
 		
 			"modelname"		""
-			
-			"animation"
-			{
-				"name"		"PRIMARY"
-				"activity"	"ACT_MP_STAND_PRIMARY"
-				"default"	"1"
-			}
-			"animation"
-			{
-				"name"		"SECONDARY"
-				"activity"	"ACT_MP_STAND_SECONDARY"
-			}
-			"animation"
-			{
-				"name"		"MELEE"
-				"activity"	"ACT_MP_STAND_MELEE"
-			}
-			"animation"
-			{
-				"name"		"BUILDING"
-				"activity"	"ACT_MP_STAND_BUILDING"
-			}
-			"animation"
-			{
-				"name"		"PDA"
-				"activity"	"ACT_MP_STAND_PDA"
-			}
-			"animation"
-			{
-				"name"		"ITEM1"
-				"activity"	"ACT_MP_STAND_ITEM1"
-			}						
-			"animation"
-			{
-				"name"		"ITEM2"
-				"activity"	"ACT_MP_STAND_ITEM2"
-			}									
-			"animation"
-			{
-				"name"		"MELEE_ALLCLASS"
-				"activity"	"ACT_MP_STAND_MELEE_ALLCLASS"
-			}
-			"animation"
-			{
-				"name"		"PRIMARY2"
-				"activity"	"ACT_MP_STAND_PRIMARY"
-			}
-			"animation"
-			{
-				"name"		"SECONDARY2"
-				"activity"	"ACT_MP_STAND_SECONDARY2"
-			}
 		}
 
 		"customclassdata"
@@ -280,6 +228,110 @@
 				"origin_y"		"-2"
 				"origin_z"		"-82"
 			}
+		}
+	}
+
+	"CarryingWeapon"
+	{
+		"ControlName"			"EditablePanel"
+		"fieldName"				"CarryingWeapon"
+		"xpos"					"20"
+		"ypos"					"r20"
+		"zpos"					"100"
+		"wide"					"500"
+		"tall"	 				"28"
+
+		"CarryingBackground"
+		{
+			"ControlName"			"CTFImagePanel"
+			"fieldName"				"CarryingBackground"
+			"xpos"					"0"
+			"ypos"					"0"
+			"zpos"					"0"
+			"wide"					"p1"
+			"tall"	 				"f0"
+			"autoResize"			"0"
+			"pinCorner"				"0"
+			"visible"				"1"
+			"enabled"				"1"
+			"image"					"../hud/color_panel_brown"
+			"scaleImage"			"1"
+			"teambg_1"				"../hud/color_panel_brown"
+			"teambg_2"				"../hud/color_panel_red"
+			"teambg_3"				"../hud/color_panel_blu"
+			"proportionaltoparent"	"1"
+		
+			"src_corner_height"		"23"				// pixels inside the image
+			"src_corner_width"		"23"
+			
+			"draw_corner_width"		"0"				// screen size of the corners ( and sides ), proportional
+			"draw_corner_height" 	"0"	
+		}
+
+		"CarryingLabel"
+		{	
+			"ControlName"		"CExLabel"
+			"fieldName"			"CarryingLabel"
+			"font"				"ReplayBrowserSmallest"
+			"xpos"				"5"
+			"ypos"				"3"
+			"zpos"				"1"
+			"wide"				"200"
+			"tall"	 			"f0"
+			"autoResize"		"0"
+			"pinCorner"			"0"
+			"visible"			"1"
+			"enabled"			"1"
+			"textAlignment"		"North-West"
+			"dulltext"			"0"
+			"brighttext"		"0"
+			"proportionaltoparent"	"1"
+			"auto_wide_tocontents"	"1"
+			"labelText"			"%carrying%"
+		}
+
+		"CarryingLabelDropShadow"
+		{	
+			"ControlName"		"CExLabel"
+			"fieldName"			"CarryingLabelDropShadow"
+			"font"				"ReplayBrowserSmallest"
+			"xpos"				"p0.011"
+			"ypos"				"p0.12"
+			"zpos"				"0"
+			"wide"				"200"
+			"tall"	 			"f0"
+			"autoResize"		"0"
+			"pinCorner"			"0"
+			"visible"			"1"
+			"enabled"			"1"
+			"textAlignment"		"North-West"
+			"dulltext"			"0"
+			"brighttext"		"0"
+			"proportionaltoparent"	"1"
+			"auto_wide_tocontents"	"1"
+			"fgcolor_override"	"Black"
+			"labelText"			"%carrying%"
+		}
+
+		"OwnerLabel"
+		{	
+			"ControlName"		"Label"
+			"fieldName"			"OwnerLabel"
+			"font"				"FontStoreOriginalPrice"
+			"xpos"				"5"
+			"ypos"				"12"
+			"zpos"				"0"
+			"wide"				"200"
+			"tall"	 			"f0"
+			"autoResize"		"0"
+			"pinCorner"			"0"
+			"visible"			"1"
+			"enabled"			"1"
+			"textAlignment"		"North-West"
+			"dulltext"			"0"
+			"brighttext"		"0"
+			"proportionaltoparent"	"1"
+			"auto_wide_tocontents"	"1"
 		}
 	}
 }
