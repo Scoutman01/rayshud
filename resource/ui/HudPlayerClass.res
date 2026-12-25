@@ -1,3 +1,5 @@
+#base	"../../customizations/crosshairs/crosshair.res"
+
 "Resource/UI/HudPlayerClass.res"
 {
 	// player class data

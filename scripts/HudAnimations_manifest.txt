@@ -2,5 +2,6 @@ hudanimations_manifest
 {
 	"file"		"scripts/hudanimations.txt"
 	"file"		"scripts/HudAnimations_custom.txt"
+	"file"		"customizations/crosshairs/HudAnimations_crosshairs.txt"
 	"file"		"scripts/hudanimations_tf.txt"
 }

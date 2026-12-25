@@ -86,13 +86,6 @@ event HudLowAmmoPulseStop
 	Animate	  AmmoNoClip		FgColor		"Ammo In Clip"			Accel 0.0 0.0
 }
 //===========================================
-event DamagedPlayer 
-{
-	//Animate CustomCrosshair	 		FgColor 	"CrosshairDamage" 	Linear 0.0 0.00001
-	//Animate CustomCrosshair	 		FgColor 	"Crosshair" 		Linear 0.10 0.10001
-}
-
-//===========================================
 // Spy Disguise
 event HudSpyDisguiseFadeIn
 {
