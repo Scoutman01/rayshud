@@ -510,7 +510,7 @@
 		"xpos"			"r180"
 		"ypos"			"r38"
 		"zpos"			"6"
-		"wide"			"100"
+		"wide"			"105"
 		"tall"			"25"
 		"autoResize"	"0"
 		"pinCorner"		"2"
@@ -518,7 +518,7 @@
 		"enabled"		"1"
 		"tabPosition"	"0"
 		"paintbackground""0"
-		"labelText"		"#EditLoadout"
+		"labelText"		"EDIT LOADOUT (&E)"
 		"textAlignment"	"center"
 		"Command"		"openloadout"
 		"font"			"CerbeticaBold16"
@@ -1364,6 +1364,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		
+		"render_texture"	"0"
 		"fov"			"25"
 		"allow_rot"		"0"
 

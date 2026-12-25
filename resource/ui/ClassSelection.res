@@ -528,7 +528,7 @@
 		"xpos"			"135"
 		"ypos"			"r38"
 		"zpos"			"6"
-		"wide"			"100"
+		"wide"			"105"
 		"tall"			"25"
 		"autoResize"	"0"
 		"pinCorner"		"2"
@@ -1382,6 +1382,7 @@
 		"visible"		"1"
 		"enabled"		"1"
 		
+		"render_texture"	"0"
 		"fov"			"25"
 		"allow_rot"		"0"
 
