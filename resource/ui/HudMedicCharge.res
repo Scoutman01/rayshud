@@ -288,7 +288,35 @@
 		"font"			"Cerbetica16"
 		"font_minmode"	"Cerbetica12"
 		"fgcolor"	"150 150 150 255"
-	}	
+	}
+
+	"HealthClusterIcon"
+	{
+		"ControlName"	"ImagePanel"
+		"fieldName"		"HealthClusterIcon"
+		"xpos"			"9999"
+		"ypos"			"9999"
+		"wide"			"36"
+		"tall"			"36"
+		"visible"		"1"
+		"enabled"		"1"
+		"image"			"../hud/ico_health_cluster"
+		"scaleImage"	"1"	
+	}
+
+	"ResistIconAnchor"
+	{
+		"ControlName"		"EditablePanel"
+		"fieldName"			"ResistIconAnchor"
+		"xpos"				"c-290"
+		"ypos"				"31"
+		"xpos_minmode"		"c-375"
+		"ypos_minmode"		"5"
+		"wide"				"30"
+		"tall"				"30"
+		"visible"			"1"
+		"enabled"			"1"
+	}
 	
 	"ResistIcon"
 	{
@@ -303,5 +331,6 @@
 		"visible" 		"1"
 		"enabled" 		"1"
 		"image" 		"../HUD/defense_buff_bullet_blue"
+		"pin_to_sibling"	"ResistIconAnchor"
 	}
 }
