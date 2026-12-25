@@ -105,7 +105,7 @@ event HudSpyDisguiseFadeOut
 	//Animate PlayerStatusClassImage			Alpha		"0"				Linear 0.0 0.0	
 }
 
-//====================================
+//===========================================
 // Flash the medic charge hud when we have full charge
 
 event HudMedicCharged
@@ -175,6 +175,7 @@ event HudMedicChargedStop
 	Animate	ChargeMeter 	FgColor		"Uber Bar Color"		Linear 0.0 0.0001
 }
 
+//===========================================
 event HudReadyPulse
 {
 	Animate	TournamentInstructionsLabel 	FgColor		"255 165 0 255"			Linear 0.0 0.3
@@ -182,17 +183,8 @@ event HudReadyPulse
 
 	RunEvent HudReadyPulseLoop	0.6
 }
-event CompetitiveGame_HideDisconnectButton
-{
-	Animate DisconnectButton ypos r-100 Accel 0 0
-}
 
-event CompetitiveGame_ShowDisconnectButton
-{
-	Animate DisconnectButton ypos r30 Accel 0 0.4
-}
-
-//==================================================================================
+//===========================================
 // Do not move chat window
 event CompetitiveGame_LowerChatWindow	{ }
 event CompetitiveGame_RestoreChatWindow	{ }
