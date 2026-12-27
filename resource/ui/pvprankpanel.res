@@ -314,13 +314,17 @@
 			{
 				"Controlname"	"EditablePanel"
 				"fieldName"		"XPBar"
-				"xpos"			"cs-0.5"
+				"xpos"			"0"
 				"ypos"			"rs1-3"
-				"wide"			"p1"
+				"wide"			"168"
 				"tall"			"30"
 				"proportionaltoparent"	"1"
 
-	
+				if_mini // medal at the end of a casual match
+				{
+					"xpos"			"cs-0.5"
+					"wide"			"p1"
+				}
 
 				"CurrentXPLabel"
 				{

@@ -1861,7 +1861,7 @@
 	{
 		"ControlName"	"CPvPRankPanel"
 		"fieldName"		"RankModelPanel"
-		"xpos"			"cs-0.5-330"
+		"xpos"			"-400"
 		"ypos"			"cs-0.5-90"
 
 		"zpos"			"-51"
@@ -1880,7 +1880,7 @@
 	{
 		"ControlName"	"CExImageButton"
 		"fieldName"		"CycleRankTypeButton"
-		"xpos"			"cs-0.5-118"
+		"xpos"			"280"
 		"ypos"			"cs-0.5-104"
 		"zpos"			"1"
 		"wide"			"15"
@@ -1935,7 +1935,7 @@
 	{
 		"ControlName"	"CPvPRankPanel"
 		"fieldName"		"RankPanel"
-		"xpos"			"c-424"
+		"xpos"			"3"
 		"ypos"			"102"
 		"zpos"			"-1"
 		"wide"			"320"
