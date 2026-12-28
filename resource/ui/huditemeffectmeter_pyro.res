@@ -1,1 +1,1 @@
-#base "HudItemEffectMeter_Cleaver.res"
+#base "huditemeffectmeter_cleaver.res"

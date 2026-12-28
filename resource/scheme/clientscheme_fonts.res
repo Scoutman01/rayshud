@@ -869,7 +869,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"14"
 				"weight"	"500"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -879,7 +879,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"14"
 				"weight"	"500"
 				"italic"	"1"
@@ -890,7 +890,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"14"
 				"weight"	"900"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -900,7 +900,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"14"
 				"weight"	"900"
 				"italic"	"1"
@@ -911,7 +911,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"10"
 				"weight"	"900"
 				"range"		"0x0000 0x017F" //	Basic Latin, Latin-1 Supplement, Latin Extended-A
@@ -1542,7 +1542,7 @@ Scheme
 		{
 			"1"			// brower item hostname
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"22"
 				"weight"	"900"
 			}
@@ -1551,7 +1551,7 @@ Scheme
 		{
 			"1"			// browser item players and map name
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"18"
 				"weight"	"900"
 			}
@@ -1641,7 +1641,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"14"
 				"weight"	"900"
 				"antialias" "1"
@@ -1651,7 +1651,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"10"
 				"weight"	"600"
 				"additive"	"0"
@@ -2341,7 +2341,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"14"
 				"weight"	"500"
 				"additive"	"0"
@@ -2352,7 +2352,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		"Cerbetica Bold"
+				"name"		"Cerbetica_Bold"
 				"tall"		"24"
 				"weight"	"500"
 				"additive"	"0"
@@ -2836,7 +2836,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "12"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2846,7 +2846,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "13"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2856,7 +2856,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "14"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2866,7 +2866,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "15"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2876,7 +2876,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "16"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2886,7 +2886,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "17"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2896,7 +2896,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "18"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2906,7 +2906,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "20"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2916,7 +2916,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "24"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2926,7 +2926,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "24"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2937,7 +2937,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "16"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2948,7 +2948,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "32"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2959,7 +2959,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "28"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2969,7 +2969,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "32"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2979,7 +2979,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "36"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2989,7 +2989,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "42"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -2999,7 +2999,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "44"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3009,7 +3009,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "46"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3019,7 +3019,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "48"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3029,7 +3029,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "56"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3039,7 +3039,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "56"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3049,7 +3049,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "64"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3059,7 +3059,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "72"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3069,7 +3069,7 @@ Scheme
 		{
 			"1"
 			{
-				"name"		 "Cerbetica Bold"
+				"name"		 "Cerbetica_Bold"
 				"tall" 		 "124"
 				"additive"	 "0"
 				"antialias"	 "1"
@@ -3237,28 +3237,28 @@ Scheme
 		"17"		"resource/linux_fonts/FiraSans-Regular.ttf"
 		"Cerbetica" // Main font
 		{
-			"font" "resource/fonts/Cerbetica.ttf"
+			"font" "resource/fonts/cerbetica.ttf"
 			"name" "Cerbetica"
 		}
 		"Blocks" // Tournament HUD block
 		{
-			"font" "resource/fonts/Blocks.ttf"
+			"font" "resource/fonts/blocks.ttf"
 			"name" "Blocks"
 		}
 		"Symbol" // Thin Cross
 		{
-			"font" "resource/fonts/Symbol.ttf"
+			"font" "resource/fonts/symbol.ttf"
 			"name" "Symbol"
 		}
 		"Cerbetica_edited" // Edited font for TargetIDs, menus, etc.
 		{
-			"font" "resource/fonts/Cerbetica_edited.ttf"
+			"font" "resource/fonts/cerbetica_edited.ttf"
 			"name" "Cerbetica_edited"
 		}
-		"Cerbetica Bold" // Cerbetica bolded, for ammo/health, etc.
+		"Cerbetica_Bold" // Cerbetica bolded, for ammo/health, etc.
 		{
-			"font" "resource/fonts/Cerbetica_bold.ttf"
-			"name" "Cerbetica Bold"
+			"font" "resource/fonts/cerbetica_bold.ttf"
+			"name" "Cerbetica_Bold"
 		}
 		"Heydings Icons" // Used for main menu icons
 		{
