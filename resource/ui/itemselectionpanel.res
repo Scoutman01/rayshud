@@ -28,13 +28,18 @@
 			"wide"			"94"
 			"tall"			"70"
 			"model_xpos"	"2"
-			"model_wide"	"90"
+			"model_wide"	"75"
 			"model_tall"	"50"
+			"model_center_x"	"1"
 			"text_ypos"		"0"
 			"text_forcesize" "2"
 			"text_center"	"0"
 			"text_yoffset"	"2"
 			"inset_eq_y"	"55"
+			"inset_eq_x"		"55"
+
+			"deferred_description"	"1"
+			"deferred_icon"			"1"
 		}
 		"modelpanels_kv"
 		{
@@ -59,6 +64,8 @@
 			
 			"inset_eq_x"	"4"
 			"inset_eq_y"	"2"
+
+			"deferred_description"	"1"
 			
 			"itemmodelpanel"
 			{
@@ -434,9 +441,16 @@
 		"visible"		"0"
 		"bgcolor_override"		"0 0 0 0"
 		"noitem_textcolor"		"117 107 94 255"
-		"PaintBackgroundType"	"0"
-		"paintborder"	"0"
-			"BackColor"
+		"PaintBackgroundType"	"2"
+		"paintborder"	"1"
+
+		"text_ypos"			"20"
+		"text_center"		"1"
+		"model_hide"		"1"
+		"resize_to_text"	"1"
+		"padding_height"	"15"
+		
+		"BackColor"
     	{
     		"ControlName"		"EditablePanel"
     		"fieldName"			"BackColor"
@@ -458,7 +472,7 @@
 				"font"			"ItemFontAttribLarge"
 				"xpos"			"0"
 				"ypos"			"30"
-				"zpos"			"101"
+				"zpos"			"2"
 				"wide"			"140"
 				"tall"			"60"
 				"autoResize"	"0"
@@ -471,11 +485,5 @@
 				"centerwrap"	"1"
 			}
     	}
-		
-		"text_ypos"			"20"
-		"text_center"		"1"
-		"model_hide"		"1"
-		"resize_to_text"	"1"
-		"padding_height"	"15"
 	}
 }
