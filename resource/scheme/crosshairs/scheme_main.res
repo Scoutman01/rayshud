@@ -218,7 +218,7 @@ Scheme
 	{
 		"100"
 		{
-			"font" "resource/fonts/TF2Crosshairs.ttf"
+			"font" "resource/fonts/TF2Crosshairs.ttf" [!$LINUX]
 			"font" "resource/fonts/tf2crosshairs_linux.ttf" [$LINUX]
 			"name" "TF2Crosshairs"
 		}
