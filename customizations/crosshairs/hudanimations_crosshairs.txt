@@ -1,6 +1,7 @@
-// The "Crosshair" and "CrosshairDamage" color definitions are located inside clientscheme_colors.res
 event DamagedPlayer 
 {
-	Animate CustomCrosshair	 		FgColor 	"CrosshairDamage" 	Linear 0.0  0.00001
-	Animate CustomCrosshair	 		FgColor 	"Crosshair" 		Linear 0.10 0.10001
+	// Uncomment both lines, by removing the '//' before Animate "CustomCrosshair", to activate the crosshair flashing on damage
+	// The "Crosshair" and "CrosshairDamage" color definitions are located inside resource/scheme/clientscheme_colors.res
+	//Animate CustomCrosshair	 		FgColor 	"CrosshairDamage" 	Linear 0.0  0.00001
+	//Animate CustomCrosshair	 		FgColor 	"Crosshair" 		Linear 0.10 0.10001
 }
