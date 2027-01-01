@@ -238,7 +238,7 @@
 		"ControlName"			"EditablePanel"
 		"fieldName"				"CarryingWeapon"
 		"xpos"					"20"
-		"ypos"					"r20"
+		"ypos"					"r27"
 		"zpos"					"100"
 		"wide"					"500"
 		"tall"	 				"28"
