@@ -1,7 +1,7 @@
 //SourceScheme.res edited by rays, originally by:
 // Doodles - DoodleHUD - http://doodlesstuff.com
 //
-#base "SourceSchemeBase.res"
+#base "sourceschemebase.res"
 Scheme
 {
 	Colors
@@ -339,7 +339,7 @@ Scheme
 	{
 		"9"
 		{
-			"font" "resource/TF2Build.ttf"
+			"font" "resource/tf2build.ttf"
 			"name" "TF2 Build"
 			"russian"
 			{

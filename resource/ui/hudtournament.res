@@ -1,6 +1,6 @@
 //tick 52000
 
-"Resource/UI/HudTournament.res"
+"resource/ui/hudtournament.res"
 {
 	HudTournament
 	{
