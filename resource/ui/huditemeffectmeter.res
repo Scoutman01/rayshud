@@ -8,6 +8,7 @@
 		"xpos"			"c-75"
 		"ypos"			"c137"
 		"ypos_minmode"	"c60"
+		"zpos"			"-1"
 		"wide"			"500"
 		"tall"			"500"
 		"MeterFG"		"White"
