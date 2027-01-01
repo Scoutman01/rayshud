@@ -1,4 +1,4 @@
-"resource/quickplaydialog.res"
+"resource/ui/quickplaydialog.res"
 {
 	"QuickplayDialog"
 	{

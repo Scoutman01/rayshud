@@ -1,4 +1,4 @@
-"resource/ui/itempickuppanel.res"
+"resource/ui/econ/itempickuppanel.res"
 {
 	"item_pickup"
 	{

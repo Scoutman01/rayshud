@@ -1,4 +1,4 @@
-"resource/ui/winpanel.res"
+"resource/ui/statsummary_embedded.res"
 {
 	"TFStatsSummary"
 	{

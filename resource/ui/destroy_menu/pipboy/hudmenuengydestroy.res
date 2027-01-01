@@ -1,4 +1,4 @@
-"resource/ui/build_menu/hudmenuengydestroy.res"
+"resource/ui/destroy_menu/pipboy/hudmenuengydestroy.res"
 {
 	"MainBackground"	
 	{

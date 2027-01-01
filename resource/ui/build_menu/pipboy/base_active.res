@@ -1,4 +1,4 @@
-"resource/ui/build_menu/base.res"
+"resource/ui/build_menu/pipboy/base_active.res"
 {
 	"ItemNameLabel"
 	{	

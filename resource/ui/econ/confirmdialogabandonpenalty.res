@@ -1,4 +1,4 @@
-"resource/ui/confirmdialogabandonpenalty.res"
+"resource/ui/econ/confirmdialogabandonpenalty.res"
 {
 	"ConfirmDialog"
 	{

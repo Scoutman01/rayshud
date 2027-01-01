@@ -1,4 +1,4 @@
-"resource/ui/confirmapplydecodedialog.res"
+"resource/ui/econ/confirmapplydecodedialog.res"
 {
 	"ConfirmApplyDecodeDialog"
 	{

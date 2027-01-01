@@ -1,4 +1,4 @@
-"resource/ui/fullloadoutpanel.res"
+"resource/ui/classloadoutpanel.res"
 {
 	"class_loadout_panel"
 	{

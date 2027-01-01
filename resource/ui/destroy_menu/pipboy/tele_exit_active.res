@@ -1,4 +1,4 @@
-"resource/ui/destroy_menu/tele_exit_active.res"
+"resource/ui/destroy_menu/pipboy/tele_exit_active.res"
 {
 	"ItemNameLabel"
 	{	

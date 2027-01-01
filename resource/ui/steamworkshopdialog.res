@@ -1,4 +1,4 @@
-"resource/steamworkshopdialog.res"
+"resource/ui/steamworkshopdialog.res"
 {
 	"SteamWorkshopDialog"
 	{

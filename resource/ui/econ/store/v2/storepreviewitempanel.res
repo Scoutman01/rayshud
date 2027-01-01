@@ -1,4 +1,4 @@
-"resource/ui/storepreviewitempanel.res"
+"resource/ui/econ/store/v2/storepreviewitempanel.res"
 {
 	"storepreviewitem"
 	{

@@ -1,4 +1,4 @@
-"resource/ui/build_menu/dispenser_inactive.res"
+"resource/ui/destroy_menu/dispenser_inactive.res"
 {
 	"ItemNameLabel"
 	{	

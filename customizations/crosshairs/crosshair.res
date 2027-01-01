@@ -1,4 +1,4 @@
-"resource/hudlayout.res"
+"customizations/crosshairs/crosshair.res"
 {
 	CustomCrosshair
 	{

@@ -1,4 +1,4 @@
-"resource/ui/huditemeffectmeter_scout.res"
+"resource/ui/huditemeffectmeter_kartcharge.res"
 {
 	HudItemEffectMeter
 	{

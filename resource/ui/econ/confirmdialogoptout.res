@@ -1,4 +1,4 @@
-"resource/ui/confirmdialogoptout.res"
+"resource/ui/econ/confirmdialogoptout.res"
 {
 	"ConfirmDialog"
 	{

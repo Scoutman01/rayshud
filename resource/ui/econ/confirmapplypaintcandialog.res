@@ -1,4 +1,4 @@
-"resource/ui/confirmapplypaintcandialog.res"
+"resource/ui/econ/confirmapplypaintcandialog.res"
 {
 	"ConfirmApplyPaintCanDialog"
 	{

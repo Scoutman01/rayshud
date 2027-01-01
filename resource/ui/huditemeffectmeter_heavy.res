@@ -1,4 +1,4 @@
-"resource/ui/huditemeffectmeter_cleaver.res"
+"resource/ui/huditemeffectmeter_heavy.res"
 {
 	HudItemEffectMeter
 	{

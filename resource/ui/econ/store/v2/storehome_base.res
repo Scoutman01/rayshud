@@ -1,4 +1,4 @@
-"resource/ui/storehome_base.res"
+"resource/ui/econ/store/v2/storehome_base.res"
 {
 	"StorePage"
 	{

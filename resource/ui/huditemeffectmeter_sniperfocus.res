@@ -1,4 +1,4 @@
-"resource/ui/huditemeffectmeter_sodapopper.res"
+"resource/ui/huditemeffectmeter_sniperfocus.res"
 {
 	HudItemEffectMeter
 	{

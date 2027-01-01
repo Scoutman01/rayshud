@@ -1,4 +1,4 @@
-"resource/ui/textwindow.res"
+"resource/ui/textwindowcustomserver.res"
 {
 	"info"
 	{

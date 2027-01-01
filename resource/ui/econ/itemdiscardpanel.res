@@ -1,4 +1,4 @@
-"resource/ui/itemdiscardpanel.res"
+"resource/ui/econ/itemdiscardpanel.res"
 {
 	"item_discard"
 	{

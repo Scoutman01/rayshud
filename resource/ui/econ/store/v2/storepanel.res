@@ -1,4 +1,4 @@
-"resource/ui/storepanel.res"
+"resource/ui/econ/store/v2/storepanel.res"
 {
 	"store_panel"
 	{

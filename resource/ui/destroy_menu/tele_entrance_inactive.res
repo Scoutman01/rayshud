@@ -1,4 +1,4 @@
-"resource/ui/build_menu/tele_entrance_inactive.res"
+"resource/ui/destroy_menu/tele_entrance_inactive.res"
 {
 	"ItemNameLabel"
 	{	

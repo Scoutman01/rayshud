@@ -1,4 +1,4 @@
-"resource/ui/mvmvictorypanel.res"
+"resource/ui/mvmvictorysplash.res"
 {	
 	"SplashContainer"
 	{

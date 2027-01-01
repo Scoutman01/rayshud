@@ -1,6 +1,6 @@
 #base "storehome_base.res"
 
-"resource/ui/storehome_premium.res"
+"resource/ui/econ/store/v2/storehome_premium.res"
 {
 	"PremiumCallout"
 	{

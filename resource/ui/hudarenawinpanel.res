@@ -1,4 +1,4 @@
-"resource/ui/arenawinpanel.res"
+"resource/ui/hudarenawinpanel.res"
 {
 	"ArenaWinPanelScores"
 	{

@@ -1,4 +1,4 @@
-"resource/ui/huditemeffectmeter_powerupbottles.res"
+"resource/ui/huditemeffectmeter_powerupbottle.res"
 {
 	HudItemEffectMeter
 	{

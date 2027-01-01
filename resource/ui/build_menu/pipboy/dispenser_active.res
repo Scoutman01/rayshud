@@ -1,6 +1,6 @@
 #base "base_active.res"
 
-"resource/ui/build_menu/dispenser_active.res"
+"resource/ui/build_menu/pipboy/dispenser_active.res"
 {
 	"ItemNameLabel"
 	{	

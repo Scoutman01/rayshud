@@ -1,4 +1,4 @@
-"resource/ui/arenateammenu.res"
+"resource/ui/hudarenateammenu.res"
 {
 	"team"
 	{

@@ -1,4 +1,4 @@
-"resource/ui/build_menu/hudmenueurekaeffect.res"
+"resource/ui/build_menu/pipboy/hudmenueurekaeffect.res"
 {
 	"MainBackground"	
 	{

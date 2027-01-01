@@ -1,4 +1,4 @@
-"resource/ui/confirmapplyteamcolorpaintcandialog.res"
+"resource/ui/econ/confirmapplyteamcolorpaintcandialog.res"
 {
 	"ConfirmApplyTeamColorPaintCanDialog"
 	{

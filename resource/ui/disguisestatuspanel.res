@@ -1,4 +1,4 @@
-"resource/ui/itemmodelpanel.res"
+"resource/ui/disguisestatuspanel.res"
 {
 	"itemmodelpanel"
 	{

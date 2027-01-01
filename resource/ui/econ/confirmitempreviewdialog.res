@@ -1,4 +1,4 @@
-"resource/ui/confirmitempreviewdialog.res"
+"resource/ui/econ/confirmitempreviewdialog.res"
 {
 	"ConfirmItemPreviewDialog"
 	{

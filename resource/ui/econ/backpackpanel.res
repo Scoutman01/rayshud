@@ -1,4 +1,4 @@
-"resource/ui/fullloadoutpanel.res"
+"resource/ui/econ/backpackpanel.res"
 {
 	"backpack_panel"
 	{

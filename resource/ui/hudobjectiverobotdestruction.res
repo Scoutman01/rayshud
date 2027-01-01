@@ -1,4 +1,4 @@
-"resource/ui/hudobjectiveflagpanel.res"
+"resource/ui/hudobjectiverobotdestruction.res"
 {	
 	"ObjectiveStatusRobotDestruction"
 	{

@@ -1,4 +1,4 @@
-"resource/ui/confirmapplystrangepartapplicationdialog.res"
+"resource/ui/econ/confirmapplystrangepartapplicationdialog.res"
 {
 	"ConfirmApplyStrangePartApplicationDialog"
 	{

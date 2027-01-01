@@ -1,6 +1,6 @@
 #base "base_selectable.res"
 
-"resource/ui/build_menu/dispenser_selectable.res"
+"resource/ui/build_menu/pipboy/dispenser_selectable.res"
 {
 	"ItemNameLabel"
 	{	

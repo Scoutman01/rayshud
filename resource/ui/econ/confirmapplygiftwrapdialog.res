@@ -1,4 +1,4 @@
-"resource/ui/confirmapplygiftwrapdialog.res"
+"resource/ui/econ/confirmapplygiftwrapdialog.res"
 {
 	"ConfirmApplyGiftWrapDialog"
 	{

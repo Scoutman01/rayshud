@@ -1,6 +1,6 @@
 #base	"huditemeffectmeter.res"
 
-"resource/ui/huditemeffectmeter.res"
+"resource/ui/hudpowerupeffectmeter.res"
 {
 	HudItemEffectMeter
 	{

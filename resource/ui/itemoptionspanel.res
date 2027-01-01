@@ -1,4 +1,4 @@
-"resource/ui/loadoutparticleslider.res"
+"resource/ui/itemoptionspanel.res"
 {
 	"PanelListPanel"
 	{

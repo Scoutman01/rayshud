@@ -1,4 +1,4 @@
-"resource/ui/tradingstartdialog.res"
+"resource/ui/econ/tradingstartdialog.res"
 {
 	"TradingStartDialog"
 	{

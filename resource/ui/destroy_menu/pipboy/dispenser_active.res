@@ -1,4 +1,4 @@
-"resource/ui/destroy_menu/dispenser_active.res"
+"resource/ui/destroy_menu/pipboy/dispenser_active.res"
 {
 	"ItemNameLabel"
 	{	

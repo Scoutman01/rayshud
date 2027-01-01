@@ -1,4 +1,4 @@
-"resource/ui/storeviewcartpanel.res"
+"resource/ui/econ/store/v2/storeviewcartpanel.res"
 {
 	"store_viewcart_panel"
 	{

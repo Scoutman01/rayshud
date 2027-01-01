@@ -1,4 +1,4 @@
-"resource/ui/huditemeffectmeter_demoman.res"
+"resource/ui/huditemeffectmeter_killstreak.res"
 {
 	HudItemEffectMeter
 	{

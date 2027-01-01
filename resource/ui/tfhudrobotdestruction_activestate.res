@@ -1,4 +1,4 @@
-"resource/ui/tfhudrobotdestruction_robotindicator.res"
+"resource/ui/tfhudrobotdestruction_activestate.res"
 {
 	"ActiveState"
 	{

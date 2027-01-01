@@ -1,4 +1,4 @@
-"resource/ui/confirmapplycardupgradeapplicationdialog.res"
+"resource/ui/econ/confirmapplycardupgradeapplicationdialog.res"
 {
 	"ConfirmApplyCardUpgradeApplicationDialog"
 	{
