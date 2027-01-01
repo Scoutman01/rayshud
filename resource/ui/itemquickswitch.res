@@ -119,10 +119,10 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"itemcontainerscroller"
-		"xpos"			"5"
+		"xpos"			"35"
 		"ypos"			"30"
-		"wide"			"265"
-		"tall"			"125"
+		"wide"			"240"
+		"tall"			"120"
 		"PaintBackgroundType"	"2"
 		"fgcolor_override"	"59 54 48 255"
 		"bgcolor_override"	"200 187 161 0"
@@ -133,7 +133,7 @@
 	{
 		"ControlName"	"EditablePanel"
 		"fieldName"		"itemcontainer"
-		"xpos"			"30"
+		"xpos"			"0"
 		"ypos"			"0"
 		"wide"			"240"
 		"tall"			"125"
